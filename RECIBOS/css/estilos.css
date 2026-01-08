@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap');
+
+* {
+  box-sizing: border-box;
+  font-family: 'Playfair Display', serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: url("../imagenes/wallpaper.png") no-repeat center center fixed;
+  background-size: cover;
+  color: #f5f5f5;
+}
+
+/* CONTENEDOR */
+.formulario {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 30px;
+  background: rgba(0,0,0,0.65);
+  border: 3px solid #d4af37;
+  border-radius: 10px;
+}
+
+h2 {
+  text-align: center;
+  color: #d4af37;
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  color: #d4af37;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+}
+
+.letras {
+  margin-top: 6px;
+  font-style: italic;
+  color: #d4af37;
+}
+
+.volver {
+  margin: 20px;
+  padding: 6px 14px;
+  background: transparent;
+  border: 1px solid #d4af37;
+  color: #d4af37;
+  cursor: pointer;
+}
+
+.volver:hover {
+  background: #d4af37;
+  color: #000;
+}
+
+.acciones {
+  margin-top: 25px;
+  display: flex;
+  gap: 15px;
+}
+
+.acciones button {
+  padding: 10px 20px;
+  background: #d4af37;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.acciones button:hover {
+  background: #f1d57a;
+}
+
+/* HISTORIAL */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border-bottom: 1px solid #d4af37;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  color: #d4af37;
+}
+
+/* PDF */
+@media print {
+  body {
+    background: none;
+    color: #000;
+  }
+
+  .volver, .acciones {
+    display: none;
+  }
+
+  .formulario {
+    background: #fff;
+    border: 3px solid #000;
+  }
+}
+@media print {
+
+  body {
+    margin: 2cm;
+  }
+
+  .hoja {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: calc(100vh - 4cm);
+  }
+
+  .recibo {
+    border: 3px solid #000;
+    padding: 20px;
+    height: 48%;
+    box-sizing: border-box;
+    page-break-inside: avoid;
+  }
+
+  button, .volver {
+    display: none !important;
+  }
+}
+

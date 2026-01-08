@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Historial de Recibos</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body onload="cargarHistorial()">
+
+<button class="volver" onclick="history.back()">⬅ Volver</button>
+
+<h2 class="titulo">Historial de Recibos</h2>
+
+<table class="tabla">
+  <thead>
+    <tr>
+      <th>No.</th>
+      <th>Fecha</th>
+      <th>Recibí de</th>
+      <th>Cantidad</th>
+      <th>Acciones</th>
+    </tr>
+  </thead>
+  <tbody id="lista">
+    <!-- Aquí se cargan los recibos -->
+  </tbody>
+</table>
+
+<script src="js/app.js"></script>
+</body>
+</html>

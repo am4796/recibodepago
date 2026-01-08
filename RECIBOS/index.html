@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta charset="UTF-8">
+<title>Recibos de Pago</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+<style>
+body {
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+    background: url('imagenes/wallpaper.png') no-repeat center center fixed;
+    background-size: cover;
+    color: #d4af37;
+}
+
+.inicio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    text-align: center;
+}
+
+h1 {
+    font-size: 3em;
+    margin-bottom: 40px;
+}
+
+.botones-inicio {
+    display: flex;
+    gap: 50px;
+}
+
+.botones-inicio button {
+    background-color: rgba(0,0,0,0.5);
+    border: 2px solid #d4af37;
+    color: #d4af37;
+    font-size: 1.5em;
+    padding: 20px 40px;
+    cursor: pointer;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+.botones-inicio button:hover {
+    background-color: #d4af37;
+    color: black;
+    transform: scale(1.05);
+}
+</style>
+</head>
+<body>
+<div class="inicio">
+    <h1>Recibos de Pago</h1>
+    <div class="botones-inicio">
+        <button onclick="location.href='nuevo.html'">📝 Nuevo Recibo</button>
+        <button onclick="location.href='historial.html'">📜 Historial</button>
+    </div>
+</div>
+</body>
+</html>

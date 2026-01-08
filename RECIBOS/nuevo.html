@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Nuevo Recibo</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body onload="iniciarNuevo()">
+
+<button class="volver" onclick="history.back()">⬅ Volver</button>
+
+<div class="formulario">
+  <h2>RECIBO DE PAGO</h2>
+
+  <p><b>Fecha:</b> <span id="fechaTexto"></span></p>
+  <p><b>No.:</b> <span id="numeroTexto"></span></p>
+
+  <label>Recibí de:</label>
+  <input id="recibi">
+
+  <label>Concepto:</label>
+  <input id="concepto">
+
+  <label>Cantidad:</label>
+  <input id="cantidad" onblur="formatearCantidad()">
+  <div id="cantidadLetra" class="letras"></div>
+
+  <label>Recibido por:</label>
+  <input id="recibido">
+
+  <label>Tipo de pago:</label>
+  <select id="pago">
+    <option>Efectivo</option>
+    <option>Cheque</option>
+    <option>Transferencia</option>
+  </select>
+
+  <label>Notas:</label>
+  <textarea id="notas"></textarea>
+
+  <div class="acciones">
+    <button onclick="guardarRecibo()">Guardar</button>
+    <button onclick="generarPDFDesdeNuevo()">Generar PDF</button>
+
+  </div>
+</div>
+
+<script src="js/letras.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
